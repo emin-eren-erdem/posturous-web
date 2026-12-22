@@ -47,7 +47,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#b69cff,#7c6bff);
 .phones{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:0;min-height:560px}
 .phone{width:250px;border-radius:38px;padding:7px;background:#05050a;border:1px solid #2d2d44;
   box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.03)}
-.phone img{display:block;width:100%;border-radius:31px}
+.phone img{display:block;width:100%;height:auto;border-radius:31px}
 .phones .p1{transform:translateY(34px) rotate(-4deg);margin-right:-34px;z-index:1}
 .phones .p2{transform:rotate(3deg);z-index:2}
 
